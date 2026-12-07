@@ -6,7 +6,7 @@
 
 ![An overhead view of Vesper Exchange showing the warm street and the cool-lit subway levels](Vesper-Exchange-Preview.jpg)
 
-**[Download the offline diorama](../../raw/main/Vesper-Exchange.html)** · **[Get the editable project ZIP](../../raw/main/Vesper-Exchange-Source.zip)** · **[See the platform close-up](qa/platform.png)**
+**[Open the live diorama](https://isiliconx.github.io/Vesper-Exchange/)** · **[Download the offline diorama](../../raw/main/Vesper-Exchange.html)** · **[Get the editable project ZIP](../../raw/main/Vesper-Exchange-Source.zip)** · **[See the platform close-up](qa/platform.png)**
 
 ## Take the night service
 
