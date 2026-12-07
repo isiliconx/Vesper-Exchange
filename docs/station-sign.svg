@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 214" role="img" aria-labelledby="title">
+<title id="title">Vesper Exchange — Night Service</title>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#16303b" opacity=".6"/></pattern></defs>
+<rect width="1100" height="214" rx="18" fill="#0a151e"/><rect x="6" y="6" width="1088" height="202" rx="14" fill="url(#grid)" stroke="#2b424d"/>
+<path d="M32 36h6v142h-6z" fill="#f6b464"/><path d="M806 151h86l30-35h125M806 151h87l30 24h124" stroke="#72d5e7" stroke-width="4" fill="none"/>
+<circle cx="894" cy="151" r="8" fill="#0a151e" stroke="#72d5e7" stroke-width="4"/><circle cx="1047" cy="116" r="5" fill="#f6b464"/><circle cx="1047" cy="175" r="5" fill="#72d5e7"/>
+<g font-family="ui-monospace,monospace"><text x="57" y="55" fill="#f6b464" font-size="16" letter-spacing="4">NIGHT SERVICE  /  STATION CUTAWAY</text><text x="55" y="125" fill="#f5f0e6" font-family="system-ui,sans-serif" font-weight="800" font-size="63">VESPER EXCHANGE</text><text x="57" y="170" fill="#a4c0cf" font-size="16" letter-spacing="3">STREET LEVEL TO THE RIVER LINE</text><text x="1047" y="55" fill="#72d5e7" font-size="16" text-anchor="end">64 SEC LOOP</text></g>
+</svg>

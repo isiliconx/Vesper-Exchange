@@ -1,0 +1,108 @@
+{
+  "views": [
+    [
+      "overview",
+      {
+        "t": 19.2,
+        "paused": true,
+        "az": 0.45,
+        "el": 0.222,
+        "zoom": 1,
+        "cameraMode": "all",
+        "preset": "all",
+        "held": 0,
+        "freeAt": 5791.0999999940395,
+        "trainX": 0,
+        "door": 1,
+        "signal": "green",
+        "draws": 51,
+        "triangles": 267416
+      }
+    ],
+    [
+      "platform",
+      {
+        "t": 23,
+        "paused": true,
+        "az": 0.14,
+        "el": 0.2,
+        "zoom": 2.14,
+        "cameraMode": "platform",
+        "preset": "platform",
+        "held": 0,
+        "freeAt": 5600.9000000059605,
+        "trainX": 0,
+        "door": 1,
+        "signal": "green",
+        "draws": 51,
+        "triangles": 267416
+      }
+    ],
+    [
+      "street",
+      {
+        "t": 9.5,
+        "paused": true,
+        "az": 0.28,
+        "el": 0.4,
+        "zoom": 1.71,
+        "cameraMode": "street",
+        "preset": "street",
+        "held": 0,
+        "freeAt": 5583.800000011921,
+        "trainX": -5.659294400183455,
+        "door": 0,
+        "signal": "red",
+        "draws": 51,
+        "triangles": 267416
+      }
+    ],
+    [
+      "deep",
+      {
+        "t": 11,
+        "paused": true,
+        "az": 0.22,
+        "el": 0.27,
+        "zoom": 2.65,
+        "cameraMode": "deep",
+        "preset": "deep",
+        "held": 0,
+        "freeAt": 5593.100000008941,
+        "trainX": -3.0548888184850043,
+        "door": 0,
+        "signal": "red",
+        "draws": 51,
+        "triangles": 267416
+      }
+    ],
+    [
+      "reverse",
+      {
+        "t": 32,
+        "paused": true,
+        "az": -2.63,
+        "el": 0.34,
+        "zoom": 1,
+        "cameraMode": "all",
+        "preset": "all",
+        "held": 0,
+        "freeAt": 5589.5,
+        "trainX": 0.6643598615916955,
+        "door": 0,
+        "signal": "red",
+        "draws": 51,
+        "triangles": 267416
+      }
+    ]
+  ],
+  "checks": [
+    "mouse orbit",
+    "wheel zoom",
+    "idle orbit resumed",
+    "animated time advancement",
+    "touch drag",
+    "pinch zoom"
+  ],
+  "pageErrors": []
+}
