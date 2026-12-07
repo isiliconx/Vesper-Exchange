@@ -6,7 +6,9 @@
 
 ![An overhead view of Vesper Exchange showing the warm street and the cool-lit subway levels](Vesper-Exchange-Preview.jpg)
 
-**[Open the live diorama](https://isiliconx.github.io/Vesper-Exchange/)** · **[Download the offline diorama](../../raw/main/Vesper-Exchange.html)** · **[Get the editable project ZIP](../../raw/main/Vesper-Exchange-Source.zip)** · **[See the platform close-up](qa/platform.png)**
+**[Open the live diorama](https://isiliconx.github.io/Vesper-Exchange/)** · **[Download the offline diorama](../../raw/main/Vesper-Exchange.html)** · **[Get the editable project ZIP](../../raw/main/Vesper-Exchange-Source.zip)** · **[See the revised platform](qa/after-platform.jpg)**
+
+**[Watch the 26-second motion preview](../../raw/main/Vesper-Exchange-Motion-Preview.mp4)** · **[Compare five original and revised views](Vesper-Exchange-Before-After.jpg)**
 
 ## Take the night service
 
@@ -42,3 +44,11 @@ No downloaded textures, images, or models are used in the diorama. Geometry, sig
 - **`05-camera.js` and `template.html`**: controls, views, and interface.
 
 Run `python3 build.py` to rebuild the standalone HTML. See the [QA captures and checks](qa/) for alternate views, a portrait viewport, and interaction tests. Touch input was tested in a phone emulator, not on a physical handset.
+
+## Night-service revision
+
+The front elevations now contain modeled room reveals, interior fixtures and shop stock, shelf lights and a rooftop silhouette specific to each building. The ticket hall has a staffed fare booth, a café counter and a moving fare gate. Light strips, utility runs, glass rails, reflections and sculpted train fronts are generated in code. The surface materials and foreground shading use real-time approximation, not a physically exact offline ray tracer.
+
+**Follow commuter** tracks the rust-coated character with the amber bag. They start beside the flower shop at 32.38 seconds, cross under red, walk to the entrance, ride the down escalator, pass the gate just after the loop wraps, descend to the North Line, and board at about 24 seconds. This follows the same 64-second world clock as the other levels. During boarding the doors stay open while exiting and arriving groups use separate windows in time.
+
+The contact sheet compares controlled camera views from the original and candidate HTML. The video is a short edit of the actual rendered interactive scene, not a generated imitation; selected shots speed through parts of the 64-second route. The bundled QA programs are optional and use Playwright, local Chromium, Pillow and ffmpeg. They are not runtime requirements. [See the original version in Git history](https://github.com/isiliconx/Vesper-Exchange/tree/1011ec862a9ffb51e22b83c4b71ebe7cac221aa4).

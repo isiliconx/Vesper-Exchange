@@ -5,7 +5,7 @@ R.setClearColor(0x10151c,0);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.
 const PI=Math.PI,TAU=PI*2,CL=(v,a,b)=>Math.max(a,Math.min(b,v)),mix=(a,b,k)=>a+(b-a)*k,mod=(a,n)=>(a%n+n)%n,sm=t=>t*t*(3-2*t),ease=(t,a,b)=>sm(CL((t-a)/(b-a),0,1));
 let seed=1958;function rand(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296}const pick=a=>a[Math.floor(rand()*a.length)];
 const world=new T.Group(), batches=new Map(), fn=[], actions=[], objs=[];world.name="City section";
-const boxG=new T.BoxGeometry(1,1,1),cylG=new T.CylinderGeometry(.5,.5,1,12),ballG=new T.SphereGeometry(.5,10,7),coneG=new T.ConeGeometry(.5,1,12),planeG=new T.PlaneGeometry(1,1);
+const boxG=new T.BoxGeometry(1,1,1),cylG=new T.CylinderGeometry(.5,.5,1,12),ballG=new T.SphereGeometry(.5,8,6),coneG=new T.ConeGeometry(.5,1,12),planeG=new T.PlaneGeometry(1,1);
 const std=new T.MeshStandardMaterial({roughness:.74}),met=new T.MeshStandardMaterial({roughness:.38,metalness:.48}),glass=new T.MeshStandardMaterial({roughness:.18,metalness:.25}),lit=new T.MeshBasicMaterial({toneMapped:false}),darksteel='#485962',o=new T.Object3D(),m4=new T.Matrix4(),wc=new T.Color();
 function group(x=0,y=0,z=0,p=world,dynamic=false){let g=new T.Group();g.position.set(x,y,z);p.add(g);g.userData.dyn=dynamic||!!p.userData.dyn;return g}
 function shape(g,x,y,z,w,h,d,c='#ffffff',p=world,m=std,rx=0,ry=0,rz=0){o.position.set(x,y,z);o.scale.set(w,h,d);o.rotation.set(rx,ry,rz);o.updateMatrix();let dyn=!!p.userData.dyn,key=g.uuid+m.uuid+dyn;let b=batches.get(key);if(!b)batches.set(key,b={g,m,dyn,a:[]});b.a.push([p,o.matrix.clone(),new T.Color(c)]);}
